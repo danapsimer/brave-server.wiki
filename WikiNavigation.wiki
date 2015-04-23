@@ -1,9 +1,0 @@
-#summary Side Bar for Wiki Pages
-
- * [Home]
- * Documentation
-   * [BraveServerRequirementsAndSpecification Requirements]
- * Contributing
-   * [BraveServerContributorGuidelines Contributor Guidelines]
-
- * [http://code.google.com/p/brave-server/w/list Index]

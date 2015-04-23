@@ -1,11 +1,9 @@
-#summary A definition of the Brave Application Archive (BAR)
-
-= Introduction =
+# Introduction #
 
 Like a WAR a BAR is a bundle containing an application's code and its configuration.  Unlike a WAR it does not, necessarily, contain all of an application's dependencies or, for that matter is it actually required to contain the application's code.
 
 
-= Details =
+# Details #
 
 The simplest form of a BAR is identical to a JAR.  It can contain java class files, like a JAR and a META-INF directory with a MANIFEST.MF file in it.  In this form, every JAR is a BAR as long as the code inside can run without any other dependencies and defines a Main-Class directive in it's MANIFEST.MF file.
 

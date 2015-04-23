@@ -1,6 +1,4 @@
-#summary Describes how to contribute code by creating a clone.
-
-= Contributing Code by Creating a Clone =
+# Contributing Code by Creating a Clone #
 
 In order to ease the contributions of other developers we have chosen to use the Mecurial version control
 system for The Brave Server Project.
@@ -13,12 +11,12 @@ repo locally and push your changes back to it.  It will then be accessible to th
 your contribution.  See [BraveServerContributorGuidelines The Contributor Guidelines] for information on how
 to design, code, and format your code.
 
-= How-To =
+## How-To ##
 
- # Navigate to the "[http://code.google.com/p/brave-server/source/checkout Source->Checkout]" tab.
- # Select the "[http://code.google.com/p/brave-server/source/createClone create a clone]" link.
- # Name and describe your clone.
- # Submit the form.
+# Navigate to the "[http://code.google.com/p/brave-server/source/checkout Source->Checkout]" tab.
+# Select the "[http://code.google.com/p/brave-server/source/createClone create a clone]" link.
+# Name and describe your clone.
+# Submit the form.
 
 These steps will create a repository that is separate, somewhat, from the main brave-server repository
 and that you will have permissions to push to.
