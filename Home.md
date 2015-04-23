@@ -7,11 +7,11 @@ in progress so please be patient.
 
 ## Documentation
 
-* [BraveServerRequirementsAndSpecification](Requirements & Specification)
-* [BraveServerUserManual](User Manual)
-* [BraveServerPluginDeveloperManual](Plugin Development Manual)
+* [Requirements & Specification](BraveServerRequirementsAndSpecification)
+* [User Manual](BraveServerUserManual)
+* [Plugin Development Manual](BraveServerPluginDeveloperManual)
 
 ## How to Contribute
 
-* [BraveServerContributorGuidelines](Contributor Guidelines)
-* [HowToCreateAClone](How-To Create a Clone)
+* [Contributor Guidelines](BraveServerContributorGuidelines)
+* [How-To Create a Clone](HowToCreateAClone)
