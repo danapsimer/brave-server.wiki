@@ -8,11 +8,11 @@ in progress so please be patient.
 
 = Documentation =
 
- * [BraveServerRequirementsAndSpecification Requirements & Specification]
- * [BraveServerUserManual User Manual]
- * [BraveServerPluginDeveloperManual Plugin Development Manual]
+* [BraveServerRequirementsAndSpecification Requirements & Specification]
+* [BraveServerUserManual User Manual]
+* [BraveServerPluginDeveloperManual Plugin Development Manual]
 
 = How to Contribute =
 
- * [BraveServerContributorGuidelines Contributor Guidelines]
- * [HowToCreateAClone How-To Create a Clone]
+* [BraveServerContributorGuidelines Contributor Guidelines]
+* [HowToCreateAClone How-To Create a Clone]
