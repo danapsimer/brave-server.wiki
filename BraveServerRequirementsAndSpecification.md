@@ -38,18 +38,23 @@ The Brave Server is a server environment that acts as an execution environment f
     <tr><th><strong>Feature</strong></th><th><strong>Description</strong></th></tr>
   </thead>
   <tbody>
-<tr><td>BraveApplicationArchiveSupport</td><td>Create a mechanism for loading and processing the contents of a BraveApplicationArchive</td></tr> 
+	<tr><td>BraveApplicationArchiveSupport</td><td>Create a mechanism for loading and processing the contents of a BraveApplicationArchive</td></tr> 
+	<tr><td>ServerLifecycleManagement</td><td>Create a server management lifecycle sequence and define the plugin interfaces for adapting a server component.</td></tr>
+	<tr><td>PojoSupport</td><td>Write a plugin for the server management system defined by ServerLifecycleManagement that will run a Pojo application.</td></tr>
+	<tr><td>DependencyManagementFramework</td><td>Define the components and interfaces used to coordinate dependency management information.</td></tr>
+	<tr><td>MavenDependencySupport</td><td>Create a maven implementation of the architecture defined by DependencyManagementFramework</td></tr>
+  </tbody>
 </table>
 
-|| ServerLifecycleManagement || Create a server management lifecycle sequence and define the plugin interfaces for adapting a server component. ||
-|| PojoSupport || Write a plugin for the server management system defined by ServerLifecycleManagement that will run a Pojo application. ||
-|| DependencyManagementFramework || Define the components and interfaces used to coordinate dependency management information. ||
-|| MavenDependencySupport || Create a maven implementation of the architecture defined by DependencyManagementFramework ||
+# Milestone 2 #
 
-=Milestone 2=
-
-|| *Feature* || *Description* ||
-|| JettySupport || Write a plugin for the server management system defined by ServerLifecycleManagement that will run the Jetty Servlet Engine. ||
-|| SpawnedServerLifecyleManagement || Modify the server management lifecycle defined by ServerLifecycleManagement to define the behaviors for spawned servers. ||
-|| SpawnedPojoSupport || Write or extend the PojoSupport plugin to handle spwaned pojo applications. ||
-
+<table>
+  <thead>
+    <tr><th><strong>Feature</strong></th><th><strong>Description</strong></th></tr>
+  </thead>
+  <tbody>
+	<tr><td>JettySupport</td><td>Write a plugin for the server management system defined by ServerLifecycleManagement that will run the Jetty Servlet Engine.</td></tr>
+	<tr><td>SpawnedServerLifecyleManagement</td><td>Modify the server management lifecycle defined by ServerLifecycleManagement to define the behaviors for spawned servers.</td></tr>
+	<tr><td>SpawnedPojoSupport</td><td>Write or extend the PojoSupport plugin to handle spwaned pojo applications.</td></tr>
+  </tbody>
+</table>
